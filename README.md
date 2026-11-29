@@ -683,6 +683,7 @@ This project is released under the MIT License.
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Vanshkumar16/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/Vanshkumar16/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Algorithm X
 |  |
 | ------- |
@@ -736,4 +737,8 @@ This project is released under the MIT License.
 |  |
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/Vanshkumar16/Leetcode/tree/master/1392-longest-happy-prefix) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Vanshkumar16/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
