@@ -259,6 +259,7 @@ This project is released under the MIT License.
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Vanshkumar16/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vanshkumar16/Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0372-super-pow](https://github.com/Vanshkumar16/Leetcode/tree/master/0372-super-pow) |
 ## String
 |  |
 | ------- |
@@ -341,6 +342,7 @@ This project is released under the MIT License.
 | ------- |
 | [0007-reverse-integer](https://github.com/Vanshkumar16/Leetcode/tree/master/0007-reverse-integer) |
 | [0089-gray-code](https://github.com/Vanshkumar16/Leetcode/tree/master/0089-gray-code) |
+| [0372-super-pow](https://github.com/Vanshkumar16/Leetcode/tree/master/0372-super-pow) |
 | [0441-arranging-coins](https://github.com/Vanshkumar16/Leetcode/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Vanshkumar16/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Vanshkumar16/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -744,4 +746,12 @@ This project is released under the MIT License.
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Vanshkumar16/Leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Vanshkumar16/Leetcode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Vanshkumar16/Leetcode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
