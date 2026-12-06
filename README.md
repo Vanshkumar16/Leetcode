@@ -341,6 +341,7 @@ This project is released under the MIT License.
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Vanshkumar16/Leetcode/tree/master/0007-reverse-integer) |
+| [0050-powx-n](https://github.com/Vanshkumar16/Leetcode/tree/master/0050-powx-n) |
 | [0089-gray-code](https://github.com/Vanshkumar16/Leetcode/tree/master/0089-gray-code) |
 | [0372-super-pow](https://github.com/Vanshkumar16/Leetcode/tree/master/0372-super-pow) |
 | [0441-arranging-coins](https://github.com/Vanshkumar16/Leetcode/tree/master/0441-arranging-coins) |
@@ -573,6 +574,7 @@ This project is released under the MIT License.
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Vanshkumar16/Leetcode/tree/master/0010-regular-expression-matching) |
+| [0050-powx-n](https://github.com/Vanshkumar16/Leetcode/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/Vanshkumar16/Leetcode/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Vanshkumar16/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Vanshkumar16/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
