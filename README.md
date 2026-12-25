@@ -358,6 +358,7 @@ This project is released under the MIT License.
 | [0007-reverse-integer](https://github.com/Vanshkumar16/Leetcode/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/Vanshkumar16/Leetcode/tree/master/0050-powx-n) |
 | [0089-gray-code](https://github.com/Vanshkumar16/Leetcode/tree/master/0089-gray-code) |
+| [0319-bulb-switcher](https://github.com/Vanshkumar16/Leetcode/tree/master/0319-bulb-switcher) |
 | [0372-super-pow](https://github.com/Vanshkumar16/Leetcode/tree/master/0372-super-pow) |
 | [0441-arranging-coins](https://github.com/Vanshkumar16/Leetcode/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Vanshkumar16/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -803,4 +804,8 @@ This project is released under the MIT License.
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vanshkumar16/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Vanshkumar16/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
