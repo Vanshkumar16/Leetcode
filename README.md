@@ -290,6 +290,7 @@ This project is released under the MIT License.
 | [0131-palindrome-partitioning](https://github.com/Vanshkumar16/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0179-largest-number](https://github.com/Vanshkumar16/Leetcode/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/Vanshkumar16/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0451-sort-characters-by-frequency](https://github.com/Vanshkumar16/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/Vanshkumar16/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0856-score-of-parentheses) |
@@ -364,6 +365,7 @@ This project is released under the MIT License.
 | [0007-reverse-integer](https://github.com/Vanshkumar16/Leetcode/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/Vanshkumar16/Leetcode/tree/master/0050-powx-n) |
 | [0089-gray-code](https://github.com/Vanshkumar16/Leetcode/tree/master/0089-gray-code) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0319-bulb-switcher](https://github.com/Vanshkumar16/Leetcode/tree/master/0319-bulb-switcher) |
 | [0372-super-pow](https://github.com/Vanshkumar16/Leetcode/tree/master/0372-super-pow) |
 | [0441-arranging-coins](https://github.com/Vanshkumar16/Leetcode/tree/master/0441-arranging-coins) |
@@ -482,6 +484,7 @@ This project is released under the MIT License.
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Vanshkumar16/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0131-palindrome-partitioning](https://github.com/Vanshkumar16/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/Vanshkumar16/Leetcode/tree/master/0198-house-robber) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0486-predict-the-winner](https://github.com/Vanshkumar16/Leetcode/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/Vanshkumar16/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/Vanshkumar16/Leetcode/tree/master/0940-distinct-subsequences-ii) |
@@ -625,6 +628,7 @@ This project is released under the MIT License.
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Vanshkumar16/Leetcode/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/Vanshkumar16/Leetcode/tree/master/0050-powx-n) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0486-predict-the-winner](https://github.com/Vanshkumar16/Leetcode/tree/master/0486-predict-the-winner) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Vanshkumar16/Leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1922-count-good-numbers](https://github.com/Vanshkumar16/Leetcode/tree/master/1922-count-good-numbers) |
@@ -728,6 +732,7 @@ This project is released under the MIT License.
 | ------- |
 | [0020-valid-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0022-generate-parentheses) |
+| [0241-different-ways-to-add-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Vanshkumar16/Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Vanshkumar16/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -827,4 +832,8 @@ This project is released under the MIT License.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Vanshkumar16/Leetcode/tree/master/0319-bulb-switcher) |
+## Memoization
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/Vanshkumar16/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 <!---LeetCode Topics End-->
